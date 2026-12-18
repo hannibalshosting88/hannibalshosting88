@@ -262,7 +262,7 @@ I'm a versatile technical professional with expertise in vehicle assessment and 
 </div>
 
 ## 🌤️ Current Weather in Charlotte, NC 
-<!-- WEATHER:START --> 🌡️ Temperature: 30°F 💨 Wind: 1 mph 🌤️ Conditions: Mainly clear 🌅 Updated: December 18, 2026 at 6:57 AM <!-- WEATHER:END -->
+<!-- WEATHER:START --> ⚠️ Weather data temporarily unavailable (Error: read ECONNRESET) <!-- WEATHER:END -->
 
 ## 🖥️ My Tech Lab & Workspace
 
